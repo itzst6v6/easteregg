@@ -1,0 +1,6 @@
+{
+  "name": "Easter Eggs Detectives",
+  "description": "Lights, Camera, Action! Group 5 project mapping hidden secrets in animation movies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
